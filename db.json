@@ -1,0 +1,64 @@
+{
+  "posts": [
+    {
+      "id": "2",
+      "title": "123123",
+      "views": 200
+    },
+    {
+      "id": "8",
+      "title": "123123",
+      "views": 200
+    },
+    {
+      "id": "9",
+      "title": "k",
+      "views": 200
+    },
+    {
+      "id": "10",
+      "title": "l",
+      "views": 200
+    },
+    {
+      "id": "13da",
+      "title": "Новый пост",
+      "body": "Новый пост"
+    },
+    {
+      "id": "af67",
+      "title": "пост 12",
+      "body": "пост 12"
+    },
+    {
+      "id": "fb82",
+      "title": "13",
+      "body": "13"
+    },
+    {
+      "id": "5eec",
+      "title": "14",
+      "body": "14"
+    },
+    {
+      "id": "c906",
+      "title": "123123",
+      "body": "123123"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "a comment about post 1",
+      "postId": null
+    },
+    {
+      "id": "2",
+      "text": "another comment about post 1",
+      "postId": null
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}
